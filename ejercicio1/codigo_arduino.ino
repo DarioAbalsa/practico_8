@@ -7,6 +7,7 @@
 // A2 = Luz / fotoresistencia (SIMULADO)
 // LEDs: 8 (temp), 9 (humedad), 10 (luz)
 // Monitor Serie: 'A' = iniciar, 'D' = detener, 'R' = resetear
+//Tinkercad tiene monitor serie para enviar las letras 
 // ============================================================
 
 // ============================================================
